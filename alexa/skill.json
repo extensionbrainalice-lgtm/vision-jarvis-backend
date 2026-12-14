@@ -1,0 +1,45 @@
+{
+  "manifest": {
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "pt-BR": {
+          "name": "Minha Alice",
+          "summary": "Alice, sua companheira de IA para conversar por voz.",
+          "description": "A Alice é uma assistente de IA que responde suas perguntas por voz, de forma curta e direta. Diga: Alexa, abrir minha alice.",
+          "examplePhrases": [
+            "Alexa, abrir minha alice",
+            "Alexa, pergunte à minha alice quero saber sobre o tempo",
+            "Alexa, peça à minha alice me ajude com uma receita"
+          ],
+          "keywords": [
+            "alice",
+            "assistente",
+            "ia"
+          ]
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Abra a skill e diga: me ajude com uma receita de bolo.",
+      "category": "ORGANIZERS_AND_ASSISTANTS",
+      "distributionCountries": [
+        "BR"
+      ]
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://COLOQUE-AQUI-O-ENDERECO-DO-RENDER.onrender.com/alexa",
+          "sslCertificateType": "Wildcard"
+        }
+      }
+    },
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}

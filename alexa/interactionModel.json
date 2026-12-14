@@ -1,0 +1,56 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "minha alice",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "QueryIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "me ajude com {query}",
+            "me ajuda com {query}",
+            "quero saber {query}",
+            "quero saber sobre {query}",
+            "me diga {query}",
+            "me fale sobre {query}",
+            "me explique {query}",
+            "pergunte {query}",
+            "responda {query}",
+            "preciso de ajuda com {query}",
+            "o que você sabe sobre {query}",
+            "me conte {query}",
+            "diga {query}",
+            "pesquise {query}",
+            "fale sobre {query}"
+          ]
+        }
+      ],
+      "types": []
+    }
+  }
+}
